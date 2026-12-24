@@ -14,12 +14,14 @@
    ],
    "tags": [
     "ci",
-    "ci:oidc:deployments"
+    "ci:oidc:deployments",
+    "ci:oidc:project:prj_tbHED6AXobAxjn15MpIle3RXtaDQ"
    ],
    "cache": false,
    "passThroughEnv": [
     "VERCEL_DEPLOYMENT_URLS",
-    "VERCEL_DEPLOYMENT_TARGETS"
+    "VERCEL_DEPLOYMENT_TARGETS",
+    "VERCEL_OIDC_PROJECT_URLS"
    ]
   }
  }
